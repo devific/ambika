@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ambika Jewellers | Heritage & Luxury</title>
+    <link rel="icon" href="https://devific.in/favicon.ico" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              plum: {
+                950: '#3A0625', // Deepest background
+                900: '#5A0E3B', // Primary
+                800: '#7B1E4A', // Secondary
+                700: '#9E2A5E',
+              },
+              gold: {
+                700: '#9C7C33',
+                500: '#C8A44D', // Accent Gold
+                400: '#D4B56A',
+                300: '#E6C77E', // Soft Gold
+                100: '#F9F1D8',
+              },
+              sand: {
+                50: '#F8F6F3',
+                100: '#EFEBE6',
+              }
+            },
+            fontFamily: {
+              serif: ['Playfair Display', 'serif'],
+              sans: ['Inter', 'sans-serif'],
+            },
+            backgroundImage: {
+              'luxury-gradient': 'linear-gradient(to bottom right, #3A0625, #6D0F45)',
+              'gold-gradient': 'linear-gradient(45deg, #C8A44D, #E6C77E, #C8A44D)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Smooth scrolling */
+      html { scroll-behavior: smooth; }
+      
+      /* Custom scrollbar */
+      ::-webkit-scrollbar { width: 8px; }
+      ::-webkit-scrollbar-track { background: #3A0625; }
+      ::-webkit-scrollbar-thumb { background: #7B1E4A; border-radius: 4px; }
+      ::-webkit-scrollbar-thumb:hover { background: #C8A44D; }
+      
+      .text-gold-gradient {
+        background: linear-gradient(to right, #C8A44D, #E6C77E, #F9F1D8, #C8A44D);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-size: 200% auto;
+        animation: shine 4s linear infinite;
+      }
+      
+      @keyframes shine {
+        to { background-position: 200% center; }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "framer-motion": "https://esm.sh/framer-motion@^12.34.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.564.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-sand-50 text-plum-950 font-sans antialiased overflow-x-hidden">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
